@@ -165,6 +165,6 @@
 <!-- 宿題まで書き終え、もう AWS を使わないと決めたときに片付けて、この欄を書いて push します。
      期限を過ぎても発展を続ける場合は「後で行う」を選んで予定の時期を書き、片付けたらこの欄を書き直して push します。 -->
 
-- 片付けの状況：後で行う（予定の時期：2026 年 12 月中。発展1 と 2-2 を試してから片付ける）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+- 片付けの状況：済（2026-12-04 に片付けた。発展1 と 2-2 は行わずに終えた）
+- `terraform destroy` の最後の行：`Destroy complete! Resources: 37 destroyed.`（発展2 で作ったエイリアスを含む。発展1 の Secrets Manager のシークレットは作っていない）
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：`バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。`
